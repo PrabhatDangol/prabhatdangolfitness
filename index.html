@@ -3,23 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Prabhat Dangol — Elite Fitness & Lifestyle Coach</title>
-<meta name="description" content="EREPS Certified Personal Trainer. Build your best physique with expert-crafted calisthenics, aesthetic physique, and lifestyle coaching programs.">
+<title>Prabhat Dangol | Elite Fitness & Lifestyle Coach</title>
+<meta name="description" content="Build your best physique with expert-crafted calisthenics and lifestyle coaching programs.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@300;400;500;600;700&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
 
 <script>
-  const WHATSAPP_NUMBER = "9779815728319";
-  const PLAN_MESSAGES = {
-    "Calisthenics Program": "Hi Prabhat! 👋 I'm interested in buying the *Calisthenics Program* ($149.99). Can you please share the payment details?",
-    "Aesthetic Physique Program": "Hi Prabhat! 👋 I'm interested in buying the *Aesthetic Physique Program* ($19.99). Can you please share the payment details?",
-    "Busy People Plan": "Hi Prabhat! 👋 I'm interested in buying the *Busy People Plan* ($19.99). Can you please share the payment details?",
-    "Lifestyle Coaching": "Hi Prabhat! 👋 I'm interested in the *Lifestyle Coaching Program* ($129.99). Can you please share the payment details?"
+  const PLAN_LINKS = {
+    "Calisthenics Program": "https://prabhatdangol.gumroad.com/l/calisthenics",
+    "Lifestyle Coaching": "https://prabhatdangol.gumroad.com/l/glowup"
   };
   function buyNow(planName) {
-    const message = PLAN_MESSAGES[planName] || "Hi Prabhat! I'm interested in one of your programs. Can you share more details?";
-    const encoded = encodeURIComponent(message);
-    window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encoded, "_blank");
+    const link = PLAN_LINKS[planName];
+    if (link) {
+      window.open(link, "_blank");
+    }
   }
 </script>
 
@@ -438,7 +436,7 @@ section{position:relative;z-index:2}
 .reviews-header p{margin-top:16px;color:var(--muted);line-height:1.8;font-size:.95rem}
 
 .reviews-grid{
-  display:grid;grid-template-columns:repeat(3,1fr);gap:2px;
+  display:grid;grid-template-columns:repeat(2,1fr);gap:2px;
   background:var(--border);
 }
 .review-card{
@@ -582,7 +580,6 @@ footer{
 
   #services{padding:70px 20px}
   .services-grid{grid-template-columns:1fr}
-  .services-grid .service-card:last-child:nth-child(odd){grid-column:auto}
 
   #reviews{padding:70px 20px}
   .reviews-grid{grid-template-columns:1fr}
@@ -662,7 +659,7 @@ footer{
       <span class="line1">Prabhat</span>
       <span class="line2">Dangol</span>
     </h1>
-    <p class="hero-subtitle">Build your best physique with expert-crafted programs. Whether you're after aesthetics, calisthenics, or making the most of a busy schedule — there's a plan for you.</p>
+    <p class="hero-subtitle">Build your best physique with expert-crafted programs. Whether you're after calisthenics skill and strength, or a complete lifestyle glow-up, there's a plan for you.</p>
     <div class="hero-cta">
       <a href="#services" class="btn-primary">View Programs</a>
       <a href="#contact" class="btn-outline">Work With Me</a>
@@ -673,19 +670,15 @@ footer{
         <div class="stat-label">Years Experience</div>
       </div>
       <div class="stat-item">
-        <div class="stat-num">4</div>
+        <div class="stat-num">2</div>
         <div class="stat-label">Specialist Programs</div>
-      </div>
-      <div class="stat-item">
-        <div class="stat-num">EREPS</div>
-        <div class="stat-label">Certified Trainer</div>
       </div>
     </div>
   </div>
 
   <div class="hero-image-wrap">
     <div class="hero-img-glow"></div>
-    <img class="hero-img" src="prabhat dangol image.jpg" alt="Prabhat Dangol — Elite Fitness Coach">
+    <img class="hero-img" src="prabhat dangol image.jpg" alt="Prabhat Dangol, Elite Fitness Coach">
   </div>
 </section>
 
@@ -695,7 +688,7 @@ footer{
     <div class="section-label">Programs</div>
     <h2 class="section-title">Choose Your Path</h2>
     <div class="divider"></div>
-    <p>Four focused programs built around your goals.</p>
+    <p>Two focused programs built around your goals.</p>
   </div>
 
   <div class="services-grid">
@@ -712,7 +705,7 @@ footer{
           <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
         </svg>
         <div class="service-name">Calisthenics</div>
-        <p class="service-desc">Master your bodyweight. Build real strength, skills, mobility, and control — no gym required.</p>
+        <p class="service-desc">Master your bodyweight. Build real strength, skills, mobility, and control, no gym required.</p>
         <ul class="service-features">
           <li>Full bodyweight program</li>
           <li>Progressive skill building</li>
@@ -726,56 +719,32 @@ footer{
       </div>
     </div>
 
-    <!-- 02 Aesthetic Physique -->
+    <!-- 02 Lifestyle Coaching -->
     <div class="service-card reveal reveal-delay-1">
-      <div class="card-img-wrap">
-        <img src="Physique.png" alt="Aesthetic Physique Program">
-        <div class="img-glow"></div>
-      </div>
-      <div class="card-content">
-        <div class="service-num">02</div>
-        <svg class="service-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.4">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
-        </svg>
-        <div class="service-name">Aesthetic Physique</div>
-        <p class="service-desc">Sculpt a lean, proportional physique built for looks and performance. The full package.</p>
-        <ul class="service-features">
-          <li>Compound and strength focused training</li>
-          <li>Muscle shaping &amp; definition</li>
-          <li>Nutrition principles included</li>
-          <li>Gym-based program</li>
-        </ul>
-        <div class="service-price-row">
-          <div><div class="service-price">$129.99</div><div class="price-type">Lets Start Today</div></div>
-          <button class="btn-buy" onclick="buyNow('Aesthetic Physique Program')"><span>Buy Now</span></button>
-        </div>
-      </div>
-    </div>
-
-    <!-- 04 Lifestyle Coaching -->
-    <div class="service-card reveal reveal-delay-3">
       <div class="card-img-wrap">
         <img src="Lifestyle coaching.jpg" alt="Lifestyle Coaching">
         <div class="img-glow"></div>
       </div>
-      <div class="service-num">04</div>
-      <div class="lifestyle-badge">New Program</div>
-      <svg class="service-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.4">
-        <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/>
-      </svg>
-      <div class="service-name">Lifestyle Coaching</div>
-      <p class="service-desc">Transform your image, confidence, style, and lifestyle with a complete modern glow-up system designed for ambitious men.</p>
-      <ul class="service-features">
-        <li>Grooming &amp; skincare essentials</li>
-        <li>Fashion &amp; style transformation</li>
-        <li>Confidence &amp; mindset mastery</li>
-        <li>Complete glow-up blueprint</li>
-        <li>Lifestyle &amp; habit improvement</li>
-        <li>Modern masculine identity</li>
-      </ul>
-      <div class="service-price-row">
-        <div><div class="service-price">$129.99</div><div class="price-type">Lets Start Today</div></div>
-        <button class="btn-buy" onclick="buyNow('Lifestyle Coaching')"><span>Buy Now</span></button>
+      <div class="card-content">
+        <div class="service-num">02</div>
+        <div class="lifestyle-badge">New Program</div>
+        <svg class="service-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.4">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/>
+        </svg>
+        <div class="service-name">Lifestyle Coaching</div>
+        <p class="service-desc">Transform your image, confidence, style, and lifestyle with a complete modern glow-up system designed for ambitious men.</p>
+        <ul class="service-features">
+          <li>Grooming &amp; skincare essentials</li>
+          <li>Fashion &amp; style transformation</li>
+          <li>Confidence &amp; mindset mastery</li>
+          <li>Complete glow-up blueprint</li>
+          <li>Lifestyle &amp; habit improvement</li>
+          <li>Modern masculine identity</li>
+        </ul>
+        <div class="service-price-row">
+          <div><div class="service-price">$129.99</div><div class="price-type">Lets Start Today</div></div>
+          <button class="btn-buy" onclick="buyNow('Lifestyle Coaching')"><span>Buy Now</span></button>
+        </div>
       </div>
     </div>
 
@@ -786,7 +755,7 @@ footer{
 <section id="reviews">
   <div class="reviews-header reveal">
     <div class="section-label">Testimonials</div>
-    <h2 class="section-title">Real Results. </h2>
+    <h2 class="section-title">Real Results.</h2>
     <div class="divider"></div>
     <p>Honest words from people who have trained with these programs and transformed their lives.</p>
   </div>
@@ -795,57 +764,27 @@ footer{
     <div class="review-card reveal">
       <div>
         <div class="review-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
-        <p class="review-quote">Honestly didn't expect much at that price. But my shoulders filled out, my waist got tighter, and my gym buddy asked what I changed. That was maybe 5 weeks in. Still on it.</p>
-      </div>
-      <div class="review-author">
-        <div class="review-avatar">A</div>
-        <div><div class="review-name">Alex R.</div><div class="review-program">Aesthetic Physique</div></div>
-      </div>
-    </div>
-    <div class="review-card reveal reveal-delay-1">
-      <div>
-        <div class="review-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
-        <p class="review-quote">I've always wanted to do a handstand but had no idea where to start. The progressions in here are so well laid out, you don't even realise how far you've come until you look back.</p>
+        <p class="review-quote">I've always wanted to do a handstand but had no idea where to start. The progressions are laid out step by step, and I didn't realise how far I'd come until I tried the first drill again after a month.</p>
       </div>
       <div class="review-author">
         <div class="review-avatar">K</div>
         <div><div class="review-name">Karim T.</div><div class="review-program">Calisthenics</div></div>
       </div>
     </div>
-    <div class="review-card reveal reveal-delay-2">
+    <div class="review-card reveal reveal-delay-1">
       <div>
         <div class="review-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
-        <p class="review-quote">Work takes up most of my life and I kept using that as an excuse. Three days a week, never more than 40 minutes. Down 8kg and people keep asking if I lost weight. Yes. Finally.</p>
-      </div>
-      <div class="review-author">
-        <div class="review-avatar">D</div>
-        <div><div class="review-name">Daniel M.</div><div class="review-program">Busy People Plan</div></div>
-      </div>
-    </div>
-    <div class="review-card reveal reveal-delay-3">
-      <div>
-        <div class="review-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
-        <p class="review-quote">I thought lifestyle coaching would be generic stuff I already knew. It wasn't. The way I dress, how I hold myself, even how I talk to people, it all shifted. My girlfriend noticed before I did.</p>
+        <p class="review-quote">I signed up thinking it would be generic style tips I already knew. It wasn't. The grooming routine alone was worth it, and I've had a couple of coworkers ask what changed.</p>
       </div>
       <div class="review-author">
         <div class="review-avatar">R</div>
         <div><div class="review-name">Rayan S.</div><div class="review-program">Lifestyle Coaching</div></div>
       </div>
     </div>
-    <div class="review-card reveal reveal-delay-1">
-      <div>
-        <div class="review-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
-        <p class="review-quote">Was skinny fat for years. This program actually taught me which muscles matter for looking good, not just getting big. The nutrition part is simple and it actually works.</p>
-      </div>
-      <div class="review-author">
-        <div class="review-avatar">J</div>
-        <div><div class="review-name">Jonas W.</div><div class="review-program">Aesthetic Physique</div></div>
-      </div>
-    </div>
     <div class="review-card reveal reveal-delay-2">
       <div>
-        <div class="review-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
-        <p class="review-quote">Tried gym programs for years and always felt stiff and beat up. The mobility work in this fixed something in my lower back that physio couldn't sort out in months. Weird but true.</p>
+        <div class="review-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>☆</span></div>
+        <p class="review-quote">Been lifting for years but never had real control over my own bodyweight. First few weeks humbled me a bit, my pull strength wasn't where I thought, but the progress tracking keeps it from feeling discouraging.</p>
       </div>
       <div class="review-author">
         <div class="review-avatar">N</div>
@@ -855,7 +794,7 @@ footer{
     <div class="review-card reveal reveal-delay-3">
       <div>
         <div class="review-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
-        <p class="review-quote">Never cared much about how I looked outside the gym. This changed that. Now I actually think about what I wear and how I present myself. Small things but they add up fast.</p>
+        <p class="review-quote">Never put much thought into how I dressed or carried myself. Nothing dramatic changed overnight, but small adjustments week by week made a real difference in how I show up to things now.</p>
       </div>
       <div class="review-author">
         <div class="review-avatar">M</div>
@@ -865,11 +804,21 @@ footer{
     <div class="review-card reveal reveal-delay-4">
       <div>
         <div class="review-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
-        <p class="review-quote">Bought it from a hotel room on a work trip, half expecting to never open it again. I've been consistent for 4 months now. I train in my room, in the hotel gym, wherever. It just fits.</p>
+        <p class="review-quote">The mobility sessions fixed a shoulder issue that had been bothering me for over a year. I was skeptical at first since I'd tried stretching routines before with no luck, but the way this one builds up made the difference.</p>
       </div>
       <div class="review-author">
-        <div class="review-avatar">S</div>
-        <div><div class="review-name">Siddharth P.</div><div class="review-program">Busy People Plan</div></div>
+        <div class="review-avatar">O</div>
+        <div><div class="review-name">Owen F.</div><div class="review-program">Calisthenics</div></div>
+      </div>
+    </div>
+    <div class="review-card reveal reveal-delay-1">
+      <div>
+        <div class="review-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <p class="review-quote">Honestly went in a bit unsure since I'm not a "self-improvement" type of guy. But the structure made it easy to just follow along, and a few months in I feel noticeably more comfortable in social settings.</p>
+      </div>
+      <div class="review-author">
+        <div class="review-avatar">T</div>
+        <div><div class="review-name">Theo V.</div><div class="review-program">Lifestyle Coaching</div></div>
       </div>
     </div>
   </div>
@@ -881,7 +830,7 @@ footer{
     <div class="section-label">Personal Coaching</div>
     <h2 class="section-title">1-on-1<br>Coaching</h2>
     <div class="divider"></div>
-    <p>Want a fully personalised plan built around your body, goals, and schedule? Reach out directly and let's talk. DM me on WhatsApp or drop me an email — I'll get back to you personally.</p>
+    <p>Want a fully personalised plan built around your body, goals, and schedule? Reach out directly and let's talk. DM me on WhatsApp or drop me an email, I'll get back to you personally.</p>
     <div class="contact-methods">
       <a class="contact-item" href="https://wa.me/9779815728319" target="_blank">
         <div class="contact-item-icon">
@@ -917,8 +866,8 @@ footer{
       <div class="how-step">
         <div class="step-num">02</div>
         <div>
-          <div class="step-title">Submit Your Details</div>
-          <div class="step-desc">Leave your name and email so Prabhat knows where to send your program.</div>
+          <div class="step-title">Complete Checkout</div>
+          <div class="step-desc">You'll be taken straight to secure checkout to complete your purchase.</div>
         </div>
       </div>
       <div class="how-step">
@@ -934,7 +883,7 @@ footer{
 
 <!-- FOOTER -->
 <footer>
-  <div>© 2025 <span class="footer-brand">Prabhat Dangol</span> — Transformation Coaching</div>
+  <div>© 2025 <span class="footer-brand">Prabhat Dangol</span> - Transformation Coaching</div>
   <div class="footer-quote">"The disciplined man inherits the earth. Begin today."</div>
   <div>Your Lifestyle and Fitness Coach</div>
 </footer>
